@@ -1,11 +1,5 @@
 # PixelDot2D-Framework-Patch-Notes
 
-
-
-
-
-# PixelDot2D Framework — Patch Notes
-
 Welcome to the official release history and changelog for the **PixelDot2D Framework**.
 
 ## Releases
