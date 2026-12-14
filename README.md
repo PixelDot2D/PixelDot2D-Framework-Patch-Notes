@@ -1,6 +1,6 @@
 # PixelDot2D-Framework-Patch-Notes
 
-Welcome to the official release history and changelog for the **PixelDot2D Framework** (available on the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/pixeldot2d-core-framework-370674)).
+Welcome to the official release history and changelog for the **PixelDot2D Framework** (available on the [Unity Asset Store](https://assetstore.unity.com/packages/tools/utilities/pixeldot2d-framework-370674)).
 
 For Designer workflows, architecture internals, and API references, view the [PixelDot2D Framework Documentation](https://github.com/PixelDot2D/PixelDot2D-Framework-Documentation).
 
